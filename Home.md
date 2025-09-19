@@ -1,1 +1,1 @@
-Welcome to the PF2E-Heroic-Crafting wiki!
+Welcome to the wiki!
