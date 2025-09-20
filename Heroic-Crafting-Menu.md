@@ -35,7 +35,7 @@ At the top of the Heroic Crafting Menu you can see a summary of the character, t
 
 You can click on the character portrait to open the character sheet:
 
-The icon next to "Crafting Materials:" can be used to create a Material if it doesn't exist or edit the generic crafting materials within if it does (a more detailed description of the material trove can be found [here](#TODO)).
+The icon next to "Crafting Materials:" can be used to create a [Material Trove](#TODO) if it doesn't exist or edit the Generic Crafting Materials within if it does.
 
 ## Formulas Tab
 
@@ -50,7 +50,7 @@ On this tab, you can add formulas by dragging them onto the menu, and delete the
 On this tab, you are given some details about the formulas you have as well as buttons that allow you to Begin a Project. The columns are mostly self-explanatory however, the `Quantity` column denotes the maximum quantity of the item you can craft. You can also drag items onto this page to add formulas.
 
 <img 
-    src="images/heroic-crafting-menu/begin-project/begin-project.png" alt-text="Image of the Heroic Crafting Menu Begin a Project tab"
+    src="images/heroic-crafting-menu/begin-project/begin-project.png" alt-text="Image of the Heroic Crafting Menu, Begin a Project tab"
     style="max-height:400px; max-width:400px">
 
 ## [Craft a Project](#TODO) Tab
@@ -71,4 +71,44 @@ You can also hover over the progress to view a progress bar
 
 <img 
     src="images/heroic-crafting-menu/craft-project/craft-project-progress-hover.gif" alt-text="gif of progress bar showing when hovering over project progress"
+    style="max-height:400px; max-width:400px">
+
+## [Salvage an Item](#TODO) Tab
+
+On this tab you can salvage a variety of items. This tab has two sub-tabs
+
+### Salvage New Tab
+
+This tab allows you to begin salvaging items from your inventory, the only exceptions are:
+
+-   Coins
+-   Generic Salvage Materials
+-   Generic Crafting Materials
+
+<img 
+    src="images/heroic-crafting-menu/salvage-item/salvage-new.png" alt-text="Image of the Heroic Crafting Menu, Salvage tab, Salvage New Tab"
+    style="max-height:400px; max-width:400px">
+
+### Salvage Existing Tab
+
+This tab allows you to continue salvaging items in your inventory, here you can only salvage Generic Salvage Materials
+
+<img 
+    src="images/heroic-crafting-menu/salvage-item/salvage-existing.png" alt-text="Image of the Heroic Crafting Menu, Salvage tab, Salvage Existing Tab"
+    style="max-height:400px; max-width:400px">
+
+## [Reverse Engineering](#TODO) Tab
+
+On this tab, you can reverse engineer items from your inventory, breaking them down into salvage and Beginning a Project to craft their formula
+
+<img 
+    src="images/heroic-crafting-menu/reverse-engineer/reverse-engineer.png" alt-text="Image of the Heroic Crafting Menu, Reverse Engineering Tab"
+    style="max-height:400px; max-width:400px">
+
+## Other Tab
+
+Currently, this tab only features a button to [Forage Crafting Resources](#TODO), but more buttons for other features may be added in the future.
+
+<img 
+    src="images/heroic-crafting-menu/other/other.png" alt-text="Image of the Heroic Crafting Menu, Other Tab"
     style="max-height:400px; max-width:400px">
