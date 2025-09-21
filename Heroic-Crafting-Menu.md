@@ -35,7 +35,7 @@ At the top of the Heroic Crafting Menu you can see a summary of the character, t
 
 You can click on the character portrait to open the character sheet:
 
-The icon next to "Crafting Materials:" can be used to create a [Material Trove](#TODO) if it doesn't exist or edit the Generic Crafting Materials within if it does.
+The icon next to "Crafting Materials:" can be used to create a [Material Trove](Material-Trove.md) if it doesn't exist or edit the Generic Crafting Materials within if it does.
 
 ## Formulas Tab
 
@@ -45,7 +45,7 @@ On this tab, you can add formulas by dragging them onto the menu, and delete the
     src="images/heroic-crafting-menu/formulas/add-delete-formulas.gif" alt-text="gif showing adding and deleting formulas"
     style="max-height:400px; max-width:400px">
 
-## [Begin a Project](#TODO) Tab
+## [Begin a Project](Begin-a-Project.md) Tab
 
 On this tab, you are given some details about the formulas you have as well as buttons that allow you to Begin a Project. The columns are mostly self-explanatory however, the `Quantity` column denotes the maximum quantity of the item you can craft. You can also drag items onto this page to add formulas.
 
@@ -53,7 +53,7 @@ On this tab, you are given some details about the formulas you have as well as b
     src="images/heroic-crafting-menu/begin-project/begin-project.png" alt-text="Image of the Heroic Crafting Menu, Begin a Project tab"
     style="max-height:400px; max-width:400px">
 
-## [Craft a Project](#TODO) Tab
+## [Craft a Project](Craft-a-Project.md) Tab
 
 Once you have Begun a Project, you will be able to see the details of ongoing projects on this tab as well as Craft a Project.
 
@@ -73,7 +73,7 @@ You can also hover over the progress to view a progress bar
     src="images/heroic-crafting-menu/craft-project/craft-project-progress-hover.gif" alt-text="gif of progress bar showing when hovering over project progress"
     style="max-height:400px; max-width:400px">
 
-## [Salvage an Item](#TODO) Tab
+## [Salvage an Item](Salvage-an-Item.md) Tab
 
 On this tab you can salvage a variety of items. This tab has two sub-tabs
 
@@ -97,7 +97,7 @@ This tab allows you to continue salvaging items in your inventory, here you can 
     src="images/heroic-crafting-menu/salvage-item/salvage-existing.png" alt-text="Image of the Heroic Crafting Menu, Salvage tab, Salvage Existing Tab"
     style="max-height:400px; max-width:400px">
 
-## [Reverse Engineering](#TODO) Tab
+## [Reverse Engineering](Reverse-Engineering.md) Tab
 
 On this tab, you can reverse engineer items from your inventory, breaking them down into salvage and Beginning a Project to craft their formula
 
@@ -107,7 +107,7 @@ On this tab, you can reverse engineer items from your inventory, breaking them d
 
 ## Other Tab
 
-Currently, this tab only features a button to [Forage Crafting Resources](#TODO), but more buttons for other features may be added in the future.
+Currently, this tab only features a button to [Forage Crafting Resources](Forage-Crafting-Resources.md), but more buttons for other features may be added in the future.
 
 <img 
     src="images/heroic-crafting-menu/other/other.png" alt-text="Image of the Heroic Crafting Menu, Other Tab"
