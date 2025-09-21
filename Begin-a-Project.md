@@ -63,4 +63,6 @@ When you hit the "Begin a Project" button at the bottom of the dialog, two thing
 
 2. The project will appear in the [Craft a Project Tab](./Heroic-Crafting-Menu.md#craft-a-project-tab) in the Heroic Crafting Menu
 
+3. The materials used will be taken from the Material Trove and the character's currency
+
 ![After Beginning a Project](images/begin-a-project/after-beginning-a-project.gif)
