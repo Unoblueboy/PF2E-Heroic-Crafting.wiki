@@ -57,7 +57,7 @@ This is the bottom section and allows you to decide how much you want to put int
 
 # After Beginning a Project
 
-When you hit the "Begin a Project" button at the bottom of the dialog, two things will happen.
+When you hit the "Begin a Project" button at the bottom of the dialog, three things will happen.
 
 1. A message will appear in the chat saying that the character has started a project to craft the given item
 
