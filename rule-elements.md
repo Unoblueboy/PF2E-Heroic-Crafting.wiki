@@ -130,7 +130,7 @@ upgrade: 40
 override: 50
 ```
 
-Some examples: As part of the Dismantler feat, the character can double the amout of salvage they gain when salvaging. To do this we can use the rule element below
+Some examples: As part of the Dismantler feat, the character can double the amount of salvage they gain when salvaging. To do this we can use the rule element below
 
 ```JSON
 {

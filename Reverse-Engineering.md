@@ -1,12 +1,12 @@
 # Reverse Engineering an Item
 
-To reverse engineer an item, you must first choose an item to reverse engineer either via the [Reverse Engineering Tab](./Heroic-Crafting-Menu.md#reverse-engineering-tab) in the Heroic Crafting Menu, or using the [Reverse Engineering Dialog](#reverse-engineerig-dialog).
+To reverse engineer an item, you must first choose an item to reverse engineer either via the [Reverse Engineering Tab](./Heroic-Crafting-Menu.md#reverse-engineering-tab) in the Heroic Crafting Menu, or using the [Reverse Engineering Dialog](#reverse-engineering-dialog).
 
-## Reverse Engineerig Dialog
+## Reverse Engineering Dialog
 
 The reverse engineering dialog is very simple, you can drag items from your character onto the dialog, and then click the "Reverse Engineer" button.
 
-![Reverse Engineerig Dialog](./images/reverse-engineering/dialog.png)
+![Reverse Engineering Dialog](./images/reverse-engineering/dialog.png)
 
 <hr>
 

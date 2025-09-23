@@ -45,7 +45,7 @@ Updating the craft duration will update the maximum cost you can contribute. Whe
 
 ### Contributing Materials
 
-When crafting a project, you can spend a max which is determined by the craft duration and the batch size (this can be modified further by feats). The materials that can be contributed to crafting a project can be seperated into three categories
+When crafting a project, you can spend a max which is determined by the craft duration and the batch size (this can be modified further by feats). The materials that can be contributed to crafting a project can be separated into three categories
 
 -   Currency
 -   [Generic Crafting Materials](./Material-Trove.md#generic-crafting-material)

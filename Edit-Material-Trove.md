@@ -1,6 +1,6 @@
 # Opening the Edit Material Trove Dialog
 
-Click the <img src="images/font-awesome-svg/pen-to-square-solid-full.svg" alt-text="Pen to Square" width="20px" height="20px"> icon next to the "Crafting Materials:" text and the Edit Material Trove Dindow should appear.
+Click the <img src="images/font-awesome-svg/pen-to-square-solid-full.svg" alt-text="Pen to Square" width="20px" height="20px"> icon next to the "Crafting Materials:" text and the Edit Material Trove Window should appear.
 
 ![Opening the Edit Material Trove Dialog](images/edit-material-trove/open-dialog.gif)
 

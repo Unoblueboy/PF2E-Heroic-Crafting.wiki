@@ -1,6 +1,6 @@
 # The Material Trove
 
-The Material Trove is an item used by the module to determine what the actor can use for crafting. Generally, the Material Trove will contain [Generic Crafting Materials](#generic-crafting-material), which can be used in place of currency when [Beginning a Project](#TODO) and [Crafting a Project](#TODO).
+The Material Trove is an item used by the module to determine what the actor can use for crafting. Generally, the Material Trove will contain [Generic Crafting Materials](#generic-crafting-material), which can be used in place of currency when [Beginning a Project](Begin-a-Project.md) and [Crafting a Project](./Craft-a-Project.md).
 
 Other items can be added to the Material Trove, and will then become available to use when Crafting a Project, but not when Beginning a Project.
 
