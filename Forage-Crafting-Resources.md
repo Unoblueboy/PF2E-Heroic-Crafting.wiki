@@ -1,6 +1,6 @@
 # Foraging Crafting Resources
 
-To Forage Crafting Resources, a GM must be online in order to enter the DC part way through. To start Foraging Crafting Resources, click the "Foraging Crafting Resources" button in the [Other Tab](./Heroic-Crafting-Menu.md#other-tab) in the Heroic Crafting Menu.
+To Forage Crafting Resources, a GM must be online in order to enter the DC part way through. To start Foraging Crafting Resources, click the "Foraging Crafting Resources" button in the [Other Tab](Heroic-Crafting-Menu#other-tab) in the Heroic Crafting Menu.
 
 # Foraging Crafting Resources Dialog
 

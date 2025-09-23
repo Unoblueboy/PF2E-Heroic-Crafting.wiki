@@ -1,6 +1,6 @@
 # Crafting a Project
 
-Once you have [Begun a Project](./Begin-a-Project.md), you are now able to Craft a Project by going to the [Craft a Project Tab](./Heroic-Crafting-Menu.md#craft-a-project-tab) and clicking "Craft".
+Once you have [Begun a Project](Begin-a-Project), you are now able to Craft a Project by going to the [Craft a Project Tab](Heroic-Crafting-Menu#craft-a-project-tab) and clicking "Craft".
 
 # Craft a Project Dialog
 
@@ -48,7 +48,7 @@ Updating the craft duration will update the maximum cost you can contribute. Whe
 When crafting a project, you can spend a max which is determined by the craft duration and the batch size (this can be modified further by feats). The materials that can be contributed to crafting a project can be separated into three categories
 
 -   Currency
--   [Generic Crafting Materials](./Material-Trove.md#generic-crafting-material)
+-   [Generic Crafting Materials](Material-Trove#generic-crafting-material)
 -   Other Materials
     -   This is represented by items in the Material Trove that are not Generic Crafting Materials
 

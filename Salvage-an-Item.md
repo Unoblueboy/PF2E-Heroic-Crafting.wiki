@@ -2,7 +2,7 @@
 
 To Salvage an Item, you have two options:
 
-1. Pressing the "Salvage" button next to an item on the [Salvage an Item Tab](./Heroic-Crafting-Menu.md#salvage-an-item-tab) of the Heroic Crafting Menu
+1. Pressing the "Salvage" button next to an item on the [Salvage an Item Tab](Heroic-Crafting-Menu#salvage-an-item-tab) of the Heroic Crafting Menu
 2. Pressing the "Salvage item" button at the top of the Begin a Project Tab of the Heroic Crafting Menu
 
 Doing this will open the Salvage an Item Dialog
@@ -61,7 +61,7 @@ If any of these options overlap, or represent times strictly longer than the max
 
 ## Getting your Salvage
 
-Once you click one of the buttons you will be given Generic Crafting Materials (or currency if you don't have a [Material Trove](./Material-Trove.md)) depending on the amount of time you choose to salvage for, and the buttons in the chat message will be disabled. Then a few other things will happen:
+Once you click one of the buttons you will be given Generic Crafting Materials (or currency if you don't have a [Material Trove](Material-Trove)) depending on the amount of time you choose to salvage for, and the buttons in the chat message will be disabled. Then a few other things will happen:
 
 -   If you completely salvage the item, then the item will be deleted.
 -   Else if you salvage Generic Salvage Material but don't completely salvage it, then the price will be updated to the value of remaining materials you can salvage from it.

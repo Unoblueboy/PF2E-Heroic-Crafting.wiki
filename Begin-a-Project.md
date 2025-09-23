@@ -1,8 +1,8 @@
 # Beginning a Project
 
-Before you start [Crafting a Project](./Craft-a-Project.md) you must first Begin a Project. To Begin a Project, you have two options:
+Before you start [Crafting a Project](Craft-a-Project) you must first Begin a Project. To Begin a Project, you have two options:
 
-1. Pressing the "Begin" button next to a formula on the [Begin a Project Tab](./Heroic-Crafting-Menu.md#begin-a-project-tab) of the Heroic Crafting Menu
+1. Pressing the "Begin" button next to a formula on the [Begin a Project Tab](Heroic-Crafting-Menu#begin-a-project-tab) of the Heroic Crafting Menu
 2. Pressing the "Begin a Custom Project" button at the top of the Begin a Project Tab of the Heroic Crafting Menu
 
 Doing this will open the Begin a Project Dialog
@@ -61,7 +61,7 @@ When you hit the "Begin a Project" button at the bottom of the dialog, three thi
 
 1. A message will appear in the chat saying that the character has started a project to craft the given item
 
-2. The project will appear in the [Craft a Project Tab](./Heroic-Crafting-Menu.md#craft-a-project-tab) in the Heroic Crafting Menu
+2. The project will appear in the [Craft a Project Tab](Heroic-Crafting-Menu#craft-a-project-tab) in the Heroic Crafting Menu
 
 3. The materials used will be taken from the Material Trove and the character's currency
 

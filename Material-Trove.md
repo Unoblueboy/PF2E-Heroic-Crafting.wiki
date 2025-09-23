@@ -1,6 +1,6 @@
 # The Material Trove
 
-The Material Trove is an item used by the module to determine what the actor can use for crafting. Generally, the Material Trove will contain [Generic Crafting Materials](#generic-crafting-material), which can be used in place of currency when [Beginning a Project](Begin-a-Project.md) and [Crafting a Project](./Craft-a-Project.md).
+The Material Trove is an item used by the module to determine what the actor can use for crafting. Generally, the Material Trove will contain [Generic Crafting Materials](#generic-crafting-material), which can be used in place of currency when [Beginning a Project](Begin-a-Project) and [Crafting a Project](Craft-a-Project).
 
 Other items can be added to the Material Trove, and will then become available to use when Crafting a Project, but not when Beginning a Project.
 
@@ -38,7 +38,7 @@ Dragging Generic Crafting Materials into the Material Trove will not result in t
 
 ### Editing via the Heroic Crafting Menu
 
-The easiest way to edit the value of a Material Trove is to open the [Edit Material Trove Dialog](Edit-Material-Trove.md) via the Heroic Crafting Menu.
+The easiest way to edit the value of a Material Trove is to open the [Edit Material Trove Dialog](Edit-Material-Trove) via the Heroic Crafting Menu.
 
 # Generic Crafting Material
 
